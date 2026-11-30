@@ -299,6 +299,7 @@
  "https://extensions.mistium.com/featured/Iframe+.js": "iframePlus",
  "https://extensions.penguinmod.com/extensions/0znzw/ScopeVars2.js": null,
  "https://extensions.penguinmod.com/extensions/AndrewGaming587/agBuffer.js": "agBuffer-arrayBuffer",
+ "https://extensions.penguinmod.com/extensions/AndrewGaming587/agWASM.js": "agWASMModule",
  "https://extensions.penguinmod.com/extensions/Anonymous_cat1/updateFile.js": "ACatUpdateFile",
  "https://extensions.penguinmod.com/extensions/Ashime/MoreFields.js": "0znzwMoreFields",
  "https://extensions.penguinmod.com/extensions/Codefoxy/cfupload.js": "cfupload",

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-27",
- "total_raw": 928,
- "total_merged": 485,
+ "generated_at": "2026-11-30",
+ "total_raw": 929,
+ "total_merged": 486,
  "categories": [
   "3D и физика",
   "Время и таймеры",
@@ -12772,6 +12772,36 @@
      "deprecated": false,
      "tags": null,
      "ext_id": "nishiowolibxmp"
+    }
+   ]
+  },
+  {
+   "name": "WebAssembly",
+   "description": "A way to interface with Javascript's WebAssembly API from PenguinMod! Javascript V2 extension heavily recommended.",
+   "author": "AndrewScripter587",
+   "image": "https://extensions.penguinmod.com/images/AndrewGaming587/agWASM.svg",
+   "categories": [
+    "Сеть и онлайн",
+    "Устройство и датчики",
+    "Скрипты и данные"
+   ],
+   "sources_count": 1,
+   "all_deprecated": false,
+   "variants": [
+    {
+     "source": "penguinmod",
+     "source_label": "PenguinMod",
+     "source_emoji": "🐧",
+     "url": "https://extensions.penguinmod.com/extensions/AndrewGaming587/agWASM.js",
+     "open": "https://turbowarp.org/editor?extension=https://extensions.penguinmod.com/extensions/AndrewGaming587/agWASM.js",
+     "image": "https://extensions.penguinmod.com/images/AndrewGaming587/agWASM.svg",
+     "description": "A way to interface with Javascript's WebAssembly API from PenguinMod! Javascript V2 extension heavily recommended.",
+     "author": "AndrewScripter587",
+     "author_link": null,
+     "documentation": null,
+     "deprecated": false,
+     "tags": null,
+     "ext_id": "agwasmmodule"
     }
    ]
   },
