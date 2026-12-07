@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-07",
  "sources": [
   {
    "id": "official",
@@ -59,7 +59,7 @@
    "id": "dashblocks",
    "name": "DashBlocks",
    "url": "https://dashblocks.org/extensions/",
-   "count": 66
+   "count": 65
   },
   {
    "id": "scrandled",
@@ -6245,15 +6245,6 @@
    "source": "dashblocks"
   },
   {
-   "name": "Modals",
-   "description": "Control classic modal windows in browsers!",
-   "url": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/Modals.js",
-   "image": "https://dashblocks.org/extensions/static/images/scratch_craft_2/Modals.png",
-   "author": "scratch_craft_2",
-   "author_link": null,
-   "source": "dashblocks"
-  },
-  {
    "name": "MediaRecorder",
    "description": "Record your projects directly in Dash!",
    "url": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/MediaRecorder.js",
@@ -6275,7 +6266,7 @@
    "name": "Notification",
    "description": "Send notifications with icons.",
    "url": "https://dashblocks.org/extensions/static/extensions/shilenin/Notification.js",
-   "image": "https://dashblocks.org/extensions/static/images/shilenin/Notification.svg",
+   "image": null,
    "author": "shilenin",
    "author_link": null,
    "source": "dashblocks"
@@ -6311,7 +6302,7 @@
    "name": "Auto Save",
    "description": "Several features for games",
    "url": "https://dashblocks.org/extensions/static/extensions/QBacks/AutoSave.js",
-   "image": "https://dashblocks.org/extensions/static/images/QBacks/AutoSave.svg",
+   "image": null,
    "author": "QBacks",
    "author_link": null,
    "source": "dashblocks"

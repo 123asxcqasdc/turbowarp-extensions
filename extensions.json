@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30",
- "total_raw": 929,
- "total_merged": 486,
+ "generated_at": "2026-12-07",
+ "total_raw": 928,
+ "total_merged": 485,
  "categories": [
   "3D и физика",
   "Время и таймеры",
@@ -19357,34 +19357,6 @@
    ]
   },
   {
-   "name": "Modals",
-   "description": "Control classic modal windows in browsers!",
-   "author": "scratch_craft_2",
-   "image": "https://dashblocks.org/extensions/static/images/scratch_craft_2/Modals.png",
-   "categories": [
-    "Окно и интерфейс"
-   ],
-   "sources_count": 1,
-   "all_deprecated": false,
-   "variants": [
-    {
-     "source": "dashblocks",
-     "source_label": "DashBlocks",
-     "source_emoji": "🔥",
-     "url": "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/Modals.js",
-     "open": "https://turbowarp.org/editor?extension=https://dashblocks.org/extensions/static/extensions/scratch_craft_2/Modals.js",
-     "image": "https://dashblocks.org/extensions/static/images/scratch_craft_2/Modals.png",
-     "description": "Control classic modal windows in browsers!",
-     "author": "scratch_craft_2",
-     "author_link": null,
-     "documentation": null,
-     "deprecated": false,
-     "tags": null,
-     "ext_id": "scratchcraft2alert"
-    }
-   ]
-  },
-  {
    "name": "MediaRecorder",
    "description": "Record your projects directly in Dash!",
    "author": "scratch_craft_2",
@@ -19444,7 +19416,7 @@
    "name": "Notification",
    "description": "Send notifications with icons.",
    "author": "shilenin",
-   "image": "https://dashblocks.org/extensions/static/images/shilenin/Notification.svg",
+   "image": null,
    "categories": [
     "Окно и интерфейс"
    ],
@@ -19457,7 +19429,7 @@
      "source_emoji": "🔥",
      "url": "https://dashblocks.org/extensions/static/extensions/shilenin/Notification.js",
      "open": "https://turbowarp.org/editor?extension=https://dashblocks.org/extensions/static/extensions/shilenin/Notification.js",
-     "image": "https://dashblocks.org/extensions/static/images/shilenin/Notification.svg",
+     "image": null,
      "description": "Send notifications with icons.",
      "author": "shilenin",
      "author_link": null,
@@ -19557,7 +19529,7 @@
    "name": "Auto Save",
    "description": "Several features for games",
    "author": "QBacks",
-   "image": "https://dashblocks.org/extensions/static/images/QBacks/AutoSave.svg",
+   "image": null,
    "categories": [
     "Прочее"
    ],
@@ -19570,7 +19542,7 @@
      "source_emoji": "🔥",
      "url": "https://dashblocks.org/extensions/static/extensions/QBacks/AutoSave.js",
      "open": "https://turbowarp.org/editor?extension=https://dashblocks.org/extensions/static/extensions/QBacks/AutoSave.js",
-     "image": "https://dashblocks.org/extensions/static/images/QBacks/AutoSave.svg",
+     "image": null,
      "description": "Several features for games",
      "author": "QBacks",
      "author_link": null,
