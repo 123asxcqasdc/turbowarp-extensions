@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07",
- "total_raw": 928,
- "total_merged": 485,
+ "generated_at": "2026-12-14",
+ "total_raw": 925,
+ "total_merged": 482,
  "categories": [
   "3D и физика",
   "Время и таймеры",
@@ -10115,7 +10115,7 @@
      "documentation": null,
      "deprecated": false,
      "tags": null,
-     "ext_id": "g1nxiristext"
+     "ext_id": "chinese"
     }
    ]
   },
@@ -18986,90 +18986,6 @@
      "deprecated": false,
      "tags": null,
      "ext_id": "lua"
-    }
-   ]
-  },
-  {
-   "name": "Typable Tab Key",
-   "description": "This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.",
-   "author": "MrIncredibleMaker",
-   "image": null,
-   "categories": [
-    "Текст и шрифты"
-   ],
-   "sources_count": 1,
-   "all_deprecated": false,
-   "variants": [
-    {
-     "source": "dinosaurmod",
-     "source_label": "DinosaurMod",
-     "source_emoji": "🦕",
-     "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/typable-tab-character.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/typable-tab-character.js",
-     "image": null,
-     "description": "This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.",
-     "author": "MrIncredibleMaker",
-     "author_link": null,
-     "documentation": null,
-     "deprecated": false,
-     "tags": null,
-     "ext_id": "tab"
-    }
-   ]
-  },
-  {
-   "name": "Useless blocks",
-   "description": null,
-   "author": "Jambs / jlgri",
-   "image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/Useless_Blocks.png",
-   "categories": [
-    "Скрипты и данные"
-   ],
-   "sources_count": 1,
-   "all_deprecated": false,
-   "variants": [
-    {
-     "source": "dinosaurmod",
-     "source_label": "DinosaurMod",
-     "source_emoji": "🦕",
-     "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/Useless_Blocks.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/Useless_Blocks.js",
-     "image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/Useless_Blocks.png",
-     "description": "",
-     "author": "Jambs / jlgri",
-     "author_link": null,
-     "documentation": null,
-     "deprecated": false,
-     "tags": null,
-     "ext_id": null
-    }
-   ]
-  },
-  {
-   "name": "Dogs",
-   "description": "Blocks related to dogs.",
-   "author": "MrIncredibleMaker",
-   "image": null,
-   "categories": [
-    "Скрипты и данные"
-   ],
-   "sources_count": 1,
-   "all_deprecated": false,
-   "variants": [
-    {
-     "source": "dinosaurmod",
-     "source_label": "DinosaurMod",
-     "source_emoji": "🦕",
-     "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/dogs.js",
-     "open": "https://turbowarp.org/editor?extension=https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/dogs.js",
-     "image": null,
-     "description": "Blocks related to dogs.",
-     "author": "MrIncredibleMaker",
-     "author_link": null,
-     "documentation": null,
-     "deprecated": false,
-     "tags": null,
-     "ext_id": "ilikebothcatsanddogs"
     }
    ]
   },

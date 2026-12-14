@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-14",
  "sources": [
   {
    "id": "official",
@@ -47,7 +47,7 @@
    "id": "dinosaurmod",
    "name": "DinosaurMod",
    "url": "https://dinosaurmod.github.io/extensions/",
-   "count": 8
+   "count": 5
   },
   {
    "id": "snail-ide",
@@ -5484,33 +5484,6 @@
    "name": "Lua",
    "description": "Run your own custom code written in Lua using Fengari!",
    "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/lua.js",
-   "image": null,
-   "author": "MrIncredibleMaker",
-   "author_link": null,
-   "source": "dinosaurmod"
-  },
-  {
-   "name": "Typable Tab Key",
-   "description": "This Extension was replaced by the Keys+ Extension. Gives the ability of typing the tab character.",
-   "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/typable-tab-character.js",
-   "image": null,
-   "author": "MrIncredibleMaker",
-   "author_link": null,
-   "source": "dinosaurmod"
-  },
-  {
-   "name": "Useless blocks",
-   "description": "",
-   "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/Useless_Blocks.js",
-   "image": "https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/Useless_Blocks.png",
-   "author": "Jambs / jlgri",
-   "author_link": null,
-   "source": "dinosaurmod"
-  },
-  {
-   "name": "Dogs",
-   "description": "Blocks related to dogs.",
-   "url": "https://raw.githubusercontent.com/Dinosaurmod/extensions/main/src/extensions/dogs.js",
    "image": null,
    "author": "MrIncredibleMaker",
    "author_link": null,
