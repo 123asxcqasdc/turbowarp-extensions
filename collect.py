@@ -428,6 +428,35 @@ def fetch_gaia():
     return records
 
 
+# ------------------------------------------------------------------- OmniBlocks
+def fetch_omniblocks():
+    base = "https://omniblocks.org/extensions/"
+    raw = "https://raw.githubusercontent.com/OmniBlocks/monorepo/main/extensions/extensions/"
+    manifest = get(raw + "extensions.json")
+    # The upstream manifest is JSON with full-line comments.
+    paths = json.loads(re.sub(r'^\s*//.*$', '', manifest, flags=re.M))
+    if not isinstance(paths, list) or not paths:
+        raise ValueError("Пустой или некорректный манифест OmniBlocks")
+    records = []
+    seen = set()
+    for path in paths:
+        if not isinstance(path, str) or not re.fullmatch(r'[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*', path) or path in seen:
+            raise ValueError("Некорректный или повторный путь OmniBlocks")
+        seen.add(path)
+        src = get(raw + path + ".js")
+        def fields(key):
+            return re.findall(r'^//\s*' + key + r':\s*(.+?)\s*$', src, re.M)
+        names, descriptions, authors = fields('Name'), fields('Description'), fields('By')
+        if not names:
+            raise ValueError("В расширении OmniBlocks отсутствует название: " + path)
+        author = ', '.join(re.sub(r'\s*<https?://[^>]+>', '', a) for a in authors) or None
+        link = next((m.group(1) for a in authors if (m := re.search(r'<(https?://[^>]+)>', a))), None)
+        records.append({'name': names[0], 'description': descriptions[0] if descriptions else None,
+                        'url': base + quote(path, safe='/') + '.js', 'author': author,
+                        'author_link': link, 'source': 'omniblocks'})
+    return records
+
+
 SOURCES = [
     ("official", "TurboWarp Extension Gallery (official)", "https://extensions.turbowarp.org/", fetch_official, True),
     ("sharkpool", "SharkPool's Extension Collection", "https://sharkpool-sp.github.io/SharkPools-Extensions/", fetch_sharkpool, False),
@@ -443,6 +472,7 @@ SOURCES = [
     ("crispstrobe", "CrispStrobe", "https://crispstrobe.github.io/extensions/", fetch_crispstrobe, False),
     ("electramod", "ElectraMod Extra Extensions", "https://electramod-extensions-gallery.vercel.app/", fetch_electramod, False),
     ("gaia", "Gaia’s Gallery", "https://github.com/gaiawindwave90/gaias-gallery", fetch_gaia, False),
+    ("omniblocks", "OmniBlocks Extension Gallery", "https://omniblocks.org/extensions/", fetch_omniblocks, True),
 ]
 
 

@@ -24,6 +24,7 @@
 | 🧱 CrispStrobe | https://crispstrobe.github.io/extensions/ |
 | ⚡ ElectraMod | https://electramod-extensions-gallery.vercel.app/ (архив; некоторые расширения могут зависеть от ElectraMod) |
 | 🐈 Gaia’s Gallery | https://github.com/gaiawindwave90/gaias-gallery (только записи, отмеченные как совместимые с TurboWarp) |
+| 🧩 OmniBlocks | https://omniblocks.org/extensions/ (все записи галереи; совместимость отдельных расширений с TurboWarp не проверена) |
 
 Данные лежат в [`extensions.json`](extensions.json) — расширения из перечисленных источников, объединённые по id (а если id неизвестен — по имени).
 
