@@ -817,5 +817,9 @@
  "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Tune-Shark.js": "SPtuneShark",
  "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Turbo-Skins.js": "SPturboSkins",
  "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Variables-Expanded.js": "DICandSPmonitorsPlus",
- "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/YouTube-Operations.js": "SPyoutubeoperations"
+ "https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/YouTube-Operations.js": "SPyoutubeoperations",
+ "https://omniblocks.org/extensions/derpygamer2142/GPUsb3.js": "gpusb3",
+ "https://omniblocks.org/extensions/8to16/CTDB.js": "ampctdbapi",
+ "https://omniblocks.org/extensions/CST1229/3d.js": "cst12293d",
+ "https://omniblocks.org/extensions/therad7cal/SMM2.js": "marioapi"
 }

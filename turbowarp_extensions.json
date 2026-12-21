@@ -84,6 +84,12 @@
    "name": "Gaia’s Gallery",
    "url": "https://github.com/gaiawindwave90/gaias-gallery",
    "count": 11
+  },
+  {
+   "id": "omniblocks",
+   "name": "OmniBlocks Extension Gallery",
+   "url": "https://omniblocks.org/extensions/",
+   "count": 4
   }
  ],
  "extensions": [
@@ -8072,6 +8078,38 @@
     "sensors"
    ],
    "source": "gaia"
+  },
+  {
+   "name": "GPU.sb3",
+   "description": "Use WebGPU compute shaders to accelerate your projects.",
+   "url": "https://omniblocks.org/extensions/derpygamer2142/GPUsb3.js",
+   "author": "derpygamer2142",
+   "author_link": "https://scratch.mit.edu/users/insanetaco2000/",
+   "source": "omniblocks"
+  },
+  {
+   "name": "Worldwide Database",
+   "description": "Set and receive worldwide cloud values.",
+   "url": "https://omniblocks.org/extensions/8to16/CTDB.js",
+   "author": "AmpElectrecuted, KV storage provided by Cloudflare",
+   "author_link": null,
+   "source": "omniblocks"
+  },
+  {
+   "name": "CST 3D",
+   "description": "Bring your sprites into the third dimension.",
+   "url": "https://omniblocks.org/extensions/CST1229/3d.js",
+   "author": "CST1229",
+   "author_link": "https://scratch.mit.edu/users/CST1229/",
+   "source": "omniblocks"
+  },
+  {
+   "name": "Super Mario Maker 2 Blocks",
+   "description": "Interact with the Super Mario Maker 2 API. Not affiliated with Nintendo.",
+   "url": "https://omniblocks.org/extensions/therad7cal/SMM2.js",
+   "author": "Radical",
+   "author_link": "https://scratch.mit.edu/users/MrDrProfessorRadical",
+   "source": "omniblocks"
   }
  ]
 }

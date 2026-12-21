@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-14",
- "total_raw": 925,
- "total_merged": 482,
+ "total_raw": 929,
+ "total_merged": 485,
  "categories": [
   "3D и физика",
   "Время и таймеры",
@@ -17119,7 +17119,7 @@
     "Графика и эффекты",
     "Математика и логика"
    ],
-   "sources_count": 2,
+   "sources_count": 3,
    "all_deprecated": false,
    "variants": [
     {
@@ -17151,6 +17151,21 @@
      "deprecated": false,
      "tags": null,
      "ext_id": null
+    },
+    {
+     "source": "omniblocks",
+     "source_label": "OmniBlocks",
+     "source_emoji": "🧩",
+     "url": "https://omniblocks.org/extensions/derpygamer2142/GPUsb3.js",
+     "open": "https://turbowarp.org/editor?extension=https://omniblocks.org/extensions/derpygamer2142/GPUsb3.js",
+     "image": null,
+     "description": "Use WebGPU compute shaders to accelerate your projects.",
+     "author": "derpygamer2142",
+     "author_link": "https://scratch.mit.edu/users/insanetaco2000/",
+     "documentation": null,
+     "deprecated": false,
+     "tags": null,
+     "ext_id": "gpusb3"
     }
    ]
   },
@@ -20805,6 +20820,92 @@
       "sensors"
      ],
      "ext_id": "facemesh2scratch"
+    }
+   ]
+  },
+  {
+   "name": "Worldwide Database",
+   "description": "Set and receive worldwide cloud values.",
+   "author": "AmpElectrecuted, KV storage provided by Cloudflare",
+   "image": null,
+   "categories": [
+    "Сеть и онлайн",
+    "Математика и логика"
+   ],
+   "sources_count": 1,
+   "all_deprecated": false,
+   "variants": [
+    {
+     "source": "omniblocks",
+     "source_label": "OmniBlocks",
+     "source_emoji": "🧩",
+     "url": "https://omniblocks.org/extensions/8to16/CTDB.js",
+     "open": "https://turbowarp.org/editor?extension=https://omniblocks.org/extensions/8to16/CTDB.js",
+     "image": null,
+     "description": "Set and receive worldwide cloud values.",
+     "author": "AmpElectrecuted, KV storage provided by Cloudflare",
+     "author_link": null,
+     "documentation": null,
+     "deprecated": false,
+     "tags": null,
+     "ext_id": "ampctdbapi"
+    }
+   ]
+  },
+  {
+   "name": "CST 3D",
+   "description": "Bring your sprites into the third dimension.",
+   "author": "CST1229",
+   "image": null,
+   "categories": [
+    "3D и физика"
+   ],
+   "sources_count": 1,
+   "all_deprecated": false,
+   "variants": [
+    {
+     "source": "omniblocks",
+     "source_label": "OmniBlocks",
+     "source_emoji": "🧩",
+     "url": "https://omniblocks.org/extensions/CST1229/3d.js",
+     "open": "https://turbowarp.org/editor?extension=https://omniblocks.org/extensions/CST1229/3d.js",
+     "image": null,
+     "description": "Bring your sprites into the third dimension.",
+     "author": "CST1229",
+     "author_link": "https://scratch.mit.edu/users/CST1229/",
+     "documentation": null,
+     "deprecated": false,
+     "tags": null,
+     "ext_id": "cst12293d"
+    }
+   ]
+  },
+  {
+   "name": "Super Mario Maker 2 Blocks",
+   "description": "Interact with the Super Mario Maker 2 API. Not affiliated with Nintendo.",
+   "author": "Radical",
+   "image": null,
+   "categories": [
+    "Сеть и онлайн",
+    "Скрипты и данные"
+   ],
+   "sources_count": 1,
+   "all_deprecated": false,
+   "variants": [
+    {
+     "source": "omniblocks",
+     "source_label": "OmniBlocks",
+     "source_emoji": "🧩",
+     "url": "https://omniblocks.org/extensions/therad7cal/SMM2.js",
+     "open": "https://turbowarp.org/editor?extension=https://omniblocks.org/extensions/therad7cal/SMM2.js",
+     "image": null,
+     "description": "Interact with the Super Mario Maker 2 API. Not affiliated with Nintendo.",
+     "author": "Radical",
+     "author_link": "https://scratch.mit.edu/users/MrDrProfessorRadical",
+     "documentation": null,
+     "deprecated": false,
+     "tags": null,
+     "ext_id": "marioapi"
     }
    ]
   }

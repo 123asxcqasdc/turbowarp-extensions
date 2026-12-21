@@ -21,6 +21,7 @@ SOURCE_LABELS = {
     "crispstrobe": "CrispStrobe",
     "electramod": "ElectraMod",
     "gaia": "Gaia’s Gallery",
+    "omniblocks": "OmniBlocks",
 }
 SOURCE_EMOJI = {
     "official": "✅", "sharkpool": "🦈", "dimka-10": "🔟",
@@ -29,7 +30,7 @@ SOURCE_EMOJI = {
     "dashblocks": "🔥",
     "scrandled": "🎲",
     "crispstrobe": "🧱",
-    "electramod": "⚡", "gaia": "🐈",
+    "electramod": "⚡", "gaia": "🐈", "omniblocks": "🧩",
 }
 
 # ordered: first matches win priority (we collect up to 3)

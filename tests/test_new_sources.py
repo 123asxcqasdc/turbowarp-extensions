@@ -31,6 +31,22 @@ class NewSourceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect.fetch_gaia()
 
+class OmniBlocksTests(unittest.TestCase):
+    @patch('collect.get')
+    def test_manifest_and_metadata(self, get):
+        get.side_effect = ['[\n// comment\n"user/test"\n]', '// Name: Test\n// ID: test\n// Description: Example.\n// By: Alice <https://example.org/alice>\n']
+        result = collect.fetch_omniblocks()
+        self.assertEqual(result[0]['url'], 'https://omniblocks.org/extensions/user/test.js')
+        self.assertEqual(result[0]['author'], 'Alice')
+        self.assertEqual(result[0]['author_link'], 'https://example.org/alice')
+
+    @patch('collect.get')
+    def test_rejects_traversal_and_duplicates(self, get):
+        for manifest in ('["../bad"]', '["x", "x"]', '[]'):
+            get.side_effect = lambda url: manifest if url.endswith('extensions.json') else '// Name: X\n'
+            with self.assertRaises(ValueError):
+                collect.fetch_omniblocks()
+
 
 if __name__ == '__main__':
     unittest.main()
